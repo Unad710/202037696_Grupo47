@@ -1,0 +1,4 @@
+# El sistema solo usa la biblioteca estándar de Python 3.12+.
+# Herramientas de desarrollo:
+pycodestyle>=2.11
+pytest>=8.0
